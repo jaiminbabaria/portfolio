@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:17:57Z",
+  "updated": "2026-12-28T15:01:15Z",
   "username": "jaiminbabaria",
   "stats": {
     "total": 581,
@@ -16,6 +16,14 @@
     }
   ],
   "films": [
+    {
+      "title": "Dune: Part Three",
+      "year": "2026",
+      "rating": 5.0,
+      "date": "Dec 27, 2026",
+      "url": "https://letterboxd.com/jaiminbabaria/film/dune-part-three/",
+      "rewatch": false
+    },
     {
       "title": "Resident Evil",
       "year": "2026",
@@ -86,14 +94,6 @@
       "rating": null,
       "date": "Sep 13, 2026",
       "url": "https://letterboxd.com/jaiminbabaria/film/another-round/",
-      "rewatch": false
-    },
-    {
-      "title": "Fight Back to School",
-      "year": "1991",
-      "rating": null,
-      "date": "Sep 1, 2026",
-      "url": "https://letterboxd.com/jaiminbabaria/film/fight-back-to-school/",
       "rewatch": false
     }
   ]
